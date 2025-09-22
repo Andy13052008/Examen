@@ -1,0 +1,108 @@
+/* Estilo cabecera */
+header {
+    position: relative;
+    height: 200px; /* ajusta la altura del header */
+    overflow: hidden;
+    color: white;
+}
+
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* para que se ajuste sin deformarse */
+    z-index: -1; /* manda el video al fondo */
+}
+
+
+header nav {
+    position: relative;
+    z-index: 1; /* asegura que el texto esté sobre el video */
+}
+
+.navegacion{
+    text-align: right;
+}
+.navegacion a{
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+}
+/* contenido principal */
+main {
+    background: #CAC531;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #F3F9A7, #CAC531);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #F3F9A7, #CAC531); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    min-height: 400px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    
+}
+.contenido-principal {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    background: white;
+    
+
+}
+.contenido-principal h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.producto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    width: 300px;
+    height: 200px;
+    
+}
+.producto{
+    display: inline-block;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    vertical-align: top;
+    position: relative;
+    background: #ffffff;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    flex-direction: column;
+    width: 40%;
+    height: 30%;
+    
+ 
+}
+.producto h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.productos-destacados{
+    flex-direction: column;
+/* poner los productos en columnas */
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+
+}    
+/* pie de pagina */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
